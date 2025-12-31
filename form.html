@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            margin-bottom: 10px;
+        }
+        label{
+            display: block;
+        }
+        main{
+            color: white;
+            background-color: rgb(125, 125, 125);
+            padding: 20px;
+            width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .action{
+            width: 100%;
+            height: 25px;
+        }
+        textarea{
+            width: 100%;
+            height: 50px;
+        }
+         header{
+            color: white;
+            background-color: rgba(0, 0, 0, 0.6);
+            width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            padding-left: 20px;
+            padding-right: 20px;
+            padding-bottom: 2px;
+            padding-top: 2px;
+                                 
+        }
+        .submit-non{
+               background-color: #337ab7;
+            color: white;
+            padding: 10px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            display: block;
+            margin: 0 auto; 
+        }
+        .submit-non:hover{
+            background-color: aquamarine;
+        }
+
+
+
+    </style>
+</head>
+<body>
+    <diV class="label">
+        <header>
+            <h1>Welcome to the order of beautiful films📀</h1>
+            <p>Please complete the form below🖋️</p>
+        </header>
+        <main>
+            <form action="Thanks.html" method="get">
+                <div>
+                   <Label for="full-name">Name:</Label> 
+                   <input type="text" placeholder="your name" name="full-name" id="full-name" required minlength="2" class="action">
+                </div>
+                <div>
+                    <label for="your-email">Email:</label>
+                    <input type="email" placeholder="your email" name="your-email" required minlength="" class="action">
+                </div>
+                <div>
+                    <label for="movie">Movie name:                      
+                    </label>
+                    <input type="text" name="movie" required minlength="5" class="action">
+                </div>
+                <div>
+                    <label for="Quality">Quality</label>
+                    <select id="Quality" name="Quality">
+                        <option>1080q</option>
+                        <option>720q</option>
+                        <option>480q</option>
+                        <option>144q</option>
+                    </select>                    
+                </div>
+                <div>
+                    <label for="comments">Any other comments?</label>
+                    <textarea id="comments"></textarea>
+                </div>
+                <div>
+                    <button class="submit-non" type="submit">Submit</button>
+                </div>
+            </form>    
+        </main>
+    </diV>
+</body>
+</html>
